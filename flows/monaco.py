@@ -12,7 +12,7 @@ import json
 #     sys.path.insert(0, parent_dir)
 
 
-def configure_lasvegas(conf):
+def configure_monaco(conf):
     # with open(os.path.join(parent_dir, 'conf.json'), 'r') as f:
     #     conf = json.load(f)
 

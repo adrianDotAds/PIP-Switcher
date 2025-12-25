@@ -49,7 +49,7 @@ async def main():
     ''' Main Function '''
     global conf, obs_obj, path
     # Babaguhin yung function needed based sa track na irurun
-    conf = lasvegas.configure_lasvegas(conf)
+    conf = monaco.configure_monaco(conf)
 
     # with open(path, 'w') as f:
     #     json.dump(conf, f, indent=4)
