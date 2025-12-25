@@ -1,0 +1,23 @@
+{
+    "track_map": "test",
+    "source_obs_config": {
+        "ip_address": "10.10.20.103",
+        "port": 4455,
+        "password": "FobqjuIetAAFDeEH",
+        "scenes": {
+            "last_scene": "Track with End",
+            "ads_scene": "ADS0",
+            "idle_scene": "IDLE1"
+        }
+    },
+    "destination_obs_config": {
+        "ip_address": "localhost",
+        "port": 4455,
+        "password": "CRbIOdHVgnWQy7H6",
+        "scenes": {
+            "last_scene": "Track With Half Body",
+            "ads_scene": "Half Body",
+            "idle_scene": "Clean Track"
+        }
+    }
+}
